@@ -1,22 +1,11 @@
 ## Hi there 👋
 
 ### About
- software engineer building cool apps for fun
-
-#### Other info
-- bored to be professional hacker (cybersecurity expert)
-- studying cybersecurity
-- mainly python developer
-- learning electrical engineering
+ building programs/tools for fun
 
 #### Core skils:
-**Languages**: Python, Go, C++
+**Languages**: Python, Go, C
 
-**Tools**: Vim, Node.js, Git, Docker
+**Tools**: Vim, Git, Docker
 
-**systems**: arch btw, debian, void, kali
-
-#### Connect with me
-
-[![TikTok](https://img.shields.io/badge/TikTok-%40fxnvvv-111111?style=flat&logo=tiktok&logoColor=white)](https://www.tiktok.com/@fxnvvv)<br>
-## <3 
+**systems**: arch, debian, and void linux
